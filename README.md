@@ -31,6 +31,13 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project is pinned to Node.js 24 (`.nvmrc` and `package.json`'s `engines.node`). To deploy:
+
+1. Push the project to a Git provider supported by Vercel.
+2. Import the repository at [vercel.com/new](https://vercel.com/new) and keep the detected Next.js build settings.
+3. In the Vercel project settings, set **Node.js Version** to **24.x** for the Production, Preview, and Development environments.
+4. Deploy. Vercel will build the app on Node 24 and create deployments for later pushes.
+
+Before importing, use Node 24 locally and check that the production build passes (`yarn install` followed by `yarn build`). The current local runtime must be Node 24 to verify this exactly; Vercel's setting controls its build runtime.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
