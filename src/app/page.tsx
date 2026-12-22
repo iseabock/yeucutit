@@ -81,12 +81,12 @@ export default function Home() {
                 <p><b>50 Enterpise Drive, Suite 201</b><br />Rohnert Park, Ca 94928</p>
                 <ul>
                   <li><div>Monday:</div> 10 <sup>am</sup> - 6 <sup>pm</sup></li>
-                  <li><div>Tuesday:</div> <div>Closed</div></li>
+                  <li><div>Tuesday:</div> <div>Closed <sup> </sup></div></li>
                   <li><div>Wednesday:</div> 10 <sup>am</sup> - 6 <sup>pm</sup></li>
                   <li><div>Thursday:</div> 10 <sup>am</sup> - 6 <sup>pm</sup></li>
                   <li><div>Friday:</div> 10 <sup>am</sup> - 6 <sup>pm</sup></li>
                   <li><div>Saturday:</div> 8:30 <sup>am</sup> - 2 <sup>pm</sup></li>
-                  <li><div>Sunday:</div> <div>Closed</div></li>
+                  <li><div>Sunday:</div> <div>Closed <sup> </sup></div></li>
                 </ul>
               </div>
               <div className={styles.mapContainer}>

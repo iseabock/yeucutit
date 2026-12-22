@@ -202,6 +202,7 @@
 .content .contentContainer.location .locationContainer div ul li div {
   display: table-cell;
   width: 250px;
+  height: 30px;
 }
 
 .content .contentContainer.location .locationContainer div.mapContainer {
